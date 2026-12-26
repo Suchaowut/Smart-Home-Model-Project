@@ -86,8 +86,6 @@ Smart-Home-Model-Project/
 | LED ไฟนอกบ้าน | ขา Digital Output ผ่านตัวต้านทานหรือรีเลย์ |
 | NeoPixel RGB | ขา Digital Output (สายสัญญาณเส้นเดียว) |
 
-> หมายเหตุ: ระบุหมายเลขขา GPIO จริงจาก `main.py` ในตารางนี้
-
 ---
 
 ## การติดตั้งและใช้งาน
