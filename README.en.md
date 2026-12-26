@@ -170,7 +170,7 @@ The dashboard contains cards for the **Gate**, **Indoor Light**, **Outdoor Light
 **Course:** ว32288 Robotics Practice 3, Science and Technology Learning Group
 **School:** Benjamarajrangsarit School, Chachoengsao Province, Semester 1, Academic Year 2025
 
-![Team](docs/images/team.jpg)
+![Team](docs/images/myteam.jpg)
 
 ---
 
