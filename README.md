@@ -121,7 +121,7 @@ Smart-Home-Model-Project/
 
 Dashboard ประกอบด้วยการ์ด ประตูรั้วบ้าน, ไฟในบ้าน, ไฟนอกบ้าน และ ราวตากผ้า
 
-> [Dashboard](docs/images/Dashboard.jpg)
+> ![Dashboard](docs/images/Dashboard.jpg)
 
 ---
 
