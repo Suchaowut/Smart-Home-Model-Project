@@ -86,8 +86,6 @@ All devices connect to the ESP32 as the central controller.
 | Outdoor LED | Digital output pin via resistor or relay |
 | NeoPixel RGB | Digital output pin (single data line) |
 
-> Note: Add the actual GPIO pin numbers from `main.py` to this table.
-
 ---
 
 ## Installation and Usage
@@ -123,7 +121,7 @@ All devices connect to the ESP32 as the central controller.
 
 The dashboard contains cards for the **Gate**, **Indoor Light**, **Outdoor Light**, and **Clothesline**.
 
-> *Add a dashboard screenshot and a QR code linking to the demo video here.*
+> ![Dashboard](docs/images/Dashboard.jpg)
 
 ---
 
